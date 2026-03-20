@@ -1,0 +1,83 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+.header {
+    background: #1c1e21;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 25px;
+}
+
+.action-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin: 5px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover { background: #0056b3; }
+
+/* TABLE STYLING - FIXES YOUR HOVER ISSUE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #1c1e21;
+}
+
+th {
+    color: white !important; /* Forces text to stay white */
+    padding: 15px;
+    text-align: left;
+}
+
+/* Fix: Only rows hover, not the header */
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.btn-edit { background: #ffc107; color: black; margin-right: 5px; }
+.btn-delete { background: #dc3545; }
